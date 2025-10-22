@@ -1,0 +1,12 @@
+C:\Users\Dell\source\repos\gadgethub\Data\bin\Debug\Data.dll
+C:\Users\Dell\source\repos\gadgethub\Data\bin\Debug\Data.pdb
+C:\Users\Dell\source\repos\gadgethub\Data\obj\Debug\Data.csproj.AssemblyReference.cache
+C:\Users\Dell\source\repos\gadgethub\Data\obj\Debug\Data.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\gadgethub\Data\obj\Debug\Data.dll
+C:\Users\Dell\source\repos\gadgethub\Data\obj\Debug\Data.pdb
+C:\Users\User\Downloads\gadgethub\gadgethub\Data\bin\Debug\Data.dll
+C:\Users\User\Downloads\gadgethub\gadgethub\Data\bin\Debug\Data.pdb
+C:\Users\User\Downloads\gadgethub\gadgethub\Data\obj\Debug\Data.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\gadgethub\gadgethub\Data\obj\Debug\Data.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\gadgethub\gadgethub\Data\obj\Debug\Data.dll
+C:\Users\User\Downloads\gadgethub\gadgethub\Data\obj\Debug\Data.pdb
